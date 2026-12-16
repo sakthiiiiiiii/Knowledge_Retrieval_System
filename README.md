@@ -1,4 +1,4 @@
-# SwiftPay Knowledge Desk — Enterprise HR RAG
+# Enterprise HR RAG
 
 A document-based question-answering application for HR policies and IT operations. It searches the supplied Word, PDF and Excel files, returns relevant evidence, and shows the source location behind each answer. The interface uses a beige background, red accents and black text.
 
